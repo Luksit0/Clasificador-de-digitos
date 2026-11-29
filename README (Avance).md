@@ -43,6 +43,6 @@ También puede ejecutarse en Google Colab, que ya incluye TensorFlow.
 - [x] Parte 1: Preparación del dataset (carga, normalización y visualización)
 - [x] Parte 2: Arquitectura de la red neuronal
 - [x] Parte 3: Entrenamiento del modelo y gráficas de accuracy y loss
-- [ ] Parte 4: Evaluación (accuracy, f1-score, matriz de confusión y predicciones)
+- [x] Parte 4: Evaluación (accuracy, f1-score, matriz de confusión y predicciones)
 - [ ] Parte 5: Clasificación de dígitos dibujados a mano
 - [ ] Reporte en formato IEEE
