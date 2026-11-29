@@ -6,7 +6,7 @@ Profesor: Dr. Robin Fernando Conchas Cedano.
 ## Integrantes
 
 - Jose Luis Leal Cardenas
-- _(nombre del compañero)_
+- Juan Diego Guadalupe López García
 
 ## Descripción
 
